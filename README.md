@@ -1,3 +1,5 @@
+
+
 # esbuild-elm-loader
 
 An [Elm](https://elm-lang.org) file loader for [esbuild](https://esbuild.github.io).
@@ -5,8 +7,10 @@ An [Elm](https://elm-lang.org) file loader for [esbuild](https://esbuild.github.
 ## Installation
 
 ```
-yarn add --dev https://github.com/Checksum/esbuild-elm-loader esbuild@0.8.7
+yarn add --dev https://github.com/checksum/esbuild-elm-loader esbuild@0.8.7
 ```
+
+## Usage
 
 ## Usage
 
